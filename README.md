@@ -12,7 +12,7 @@ _CADENCE GUI. Blue line is filtered dF/F, red dots are distinguished calcium eve
 
 ## Installation
 
-If you don't planning to deploy a Python environment, but want to run a program, use executable files for CADENCE ver. 1.0 for Win10 x64, Linux and MacOS from latest release (links on right side of the window). 
+If you don't planning to deploy a Python environment, but want to run a program, use executable files for CADENCE ver. 1.0 for Win10 x64, Linux and MacOS from latest <a href="https://github.com/asenicos/cadence/releases/tag/cadence">release</a> (links on right side of the window). 
 
 To run the tool from code, you need Python 3 installed in your system (we wrote and tested tool in Python 3.8). If you do not have Python on your PC, we recommend downloading and installing the Miniconda package:
 
