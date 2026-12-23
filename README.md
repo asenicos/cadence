@@ -12,27 +12,29 @@ _CADENCE GUI. Blue line is filtered dF/F, red dots are distinguished calcium eve
 
 ## Installation
 
-To run the tool, you need Python 3 installed in your system (we wrote and tested tool in Python 3.8). If you do not have Python on your PC, we recommend downloading and installing the Miniconda package:
+If you don't planning to deploy a Python environment, but want to run a program, use executable files for CADENCE ver. 1.0 for Win10 x64, Linux and MacOS from latest release (links on right side of the window). 
 
- install miniconda
+To run the tool from code, you need Python 3 installed in your system (we wrote and tested tool in Python 3.8). If you do not have Python on your PC, we recommend downloading and installing the Miniconda package:
+
+ 'install miniconda'
 
 Additional installation of PySide6/Qt package is needed for GUI, type in prompt shell:
 
- pip3 install pyside6
+ 'pip3 install pyside6'
  
 CADENCE have dependencies on the SciPy, Pandas, and Matplotlib libraries for correct functioning, so you will need to install them:
 
- conda install matplotlib
+ 'conda install matplotlib'
  
- conda install scipy
+ 'conda install scipy'
  
- conda install pandas
+ 'conda install pandas'
 
 To run examples for later analysis you will need Elephant and viziphant packages installation, see instructions by the link:
 
- pip3 install elephant
+ 'pip3 install elephant'
  
- pip3 install viziphant
+ 'pip3 install viziphant'
 
 ## Usage
 
